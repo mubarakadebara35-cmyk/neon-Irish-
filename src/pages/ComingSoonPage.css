@@ -1,0 +1,317 @@
+html,
+body,
+#root {
+  background: #0c0c0c;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+.soon-page {
+  background: #0c0c0c;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+.soon-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 24px 18px;
+}
+.soon-top h1 {
+  font-size: 30px;
+  margin: 0;
+}
+.soon-top p {
+  color: #aaa;
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+.soon-badge {
+  background:  #7b00ff;
+  color: #000;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.soon-featured {
+  display: flex;
+  gap: 24px;
+  background: #161616;
+  margin: 0 24px 24px;
+  padding: 20px;
+  border-radius: 14px;
+  border-left: 5px solid  #7b00ff;
+}
+.soon-featured img {
+  width: 190px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #222;
+}
+.soon-featured-info {
+  flex: 1;
+}
+.soon-featured-tag {
+  background:  #7b00ff;
+  color: #000;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+.soon-featured-info h2 {
+  font-size: 32px;
+  margin: 12px 0 6px;
+  letter-spacing: 1px;
+}
+.soon-featured-meta {
+  color: #ccc;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+.soon-featured-about {
+  color: #eee;
+  line-height: 1.6;
+  font-size: 15px;
+  margin: 0 0 16px;
+  max-width: 600px;
+}
+.soon-featured-btns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.notify-main {
+  background:  #7b00ff;
+  color: #000;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+.trailer-main {
+  background: #222;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.soon-featured-cast {
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 14px;
+}
+
+.soon-search-row {
+  padding: 0 24px;
+}
+.soon-search-row input {
+  width: 100%;
+  max-width: 600px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+.soon-search-row input:focus {
+  border-color:  #7b00ff;
+}
+.soon-pills {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.soon-pills button {
+  background: #1e1e1e;
+  color: #ddd;
+  border: 1px solid #333;
+  padding: 7px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.soon-pills button:hover {
+  background:  #7b00ff;
+  color: #000;
+  border-color:  #7b00ff;
+}
+.soon-count {
+  padding: 18px 24px 0;
+  color: #aaa;
+  font-size: 14px;
+  margin: 0;
+}
+.soon-no {
+  text-align: center;
+  color: #aaa;
+  padding: 40px;
+}
+
+.soon-list {
+  padding: 14px 24px;
+}
+.soon-row {
+  display: flex;
+  gap: 20px;
+  background: #141414;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #1f1f1f;
+}
+.soon-row:hover {
+  border-color: #333;
+}
+.soon-poster-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+.soon-poster-wrap img {
+  width: 180px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #222;
+  display: block;
+}
+.soon-date {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.85);
+  color:  #7b00ff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 7px;
+  border-radius: 6px;
+  text-align: center;
+}
+.soon-info {
+  flex: 1;
+}
+.soon-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.soon-title-row h2 {
+  font-size: 23px;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+.soon-rating {
+  background: #222;
+  border: 1px solid #444;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color:  #7b00ff;
+  font-weight: bold;
+}
+.soon-info p {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+.soon-info .soon-genre {
+  color:  #7b00ff;
+  font-weight: bold;
+}
+.soon-info .soon-days {
+  color: #fff;
+  font-weight: bold;
+}
+.soon-info .soon-about {
+  color: #fff;
+  margin-top: 10px;
+}
+.soon-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.notify {
+  background:  #7b00ff;
+  color: #000;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.notify-active {
+  background: #1e8a00;
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.soon-trailer {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #555;
+  padding: 9px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.soon-right {
+  min-width: 130px;
+  text-align: right;
+}
+.soon-tag {
+  background: #222;
+  border: 1px solid #444;
+  font-size: 11px;
+  padding: 5px 9px;
+  border-radius: 12px;
+  display: inline-block;
+}
+.soon-release-label {
+  color: #aaa;
+  font-size: 11px;
+  margin-top: 16px !important;
+  letter-spacing: 1px;
+}
+.soon-release-date {
+  color:  #7b00ff;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+@media (max-width: 700px) {
+  .soon-featured,
+  .soon-row {
+    flex-direction: column;
+  }
+  .soon-featured img,
+  .soon-poster-wrap img {
+    width: 100%;
+    height: auto;
+  }
+  .soon-right {
+    text-align: left;
+  }
+  .soon-featured-info h2 {
+    font-size: 26px;
+  }
+}

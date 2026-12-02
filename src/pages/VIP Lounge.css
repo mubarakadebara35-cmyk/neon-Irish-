@@ -1,0 +1,80 @@
+.vip-page { background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; width: 100%; min-height: 100vh; padding-bottom: 40px; }
+.vip-badge { background: #7c3aed; color: #fff; font-size: 11px; font-weight: bold; padding: 7px 13px; border-radius: 20px; letter-spacing: 1px; }
+.vip-hero { display: flex; gap: 30px; padding: 40px 24px; align-items: center; }
+.vip-hero-left { flex: 1; }
+.vip-hero-left h1 { font-size: 52px; line-height: 1.05; margin: 18px 0 12px; }
+.vip-hero-left h1 span { color: #a855f7; }
+.vip-hero-left p { color: #ccc; font-size: 16px; line-height: 1.6; max-width: 500px; }
+.vip-hero-btns { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+.vip-book-btn { background: #7c3aed; color: #fff; border: none; padding: 13px 24px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 15px; }
+.vip-book-btn:hover { background: #6d28d9; }
+.vip-tour-btn { background: transparent; color: #fff; border: 1px solid #555; padding: 13px 22px; border-radius: 20px; cursor: pointer; }
+.vip-stats { display: flex; gap: 30px; margin-top: 28px; }
+.vip-stats div { display: flex; flex-direction: column; }
+.vip-stats b { font-size: 22px; color: #a855f7; }
+.vip-stats span { color: #aaa; font-size: 12px; margin-top: 3px; }
+.vip-hero-right { flex: 1; position: relative; }
+.vip-hero-right img { width: 100%; height: 380px; object-fit: cover; border-radius: 16px; }
+.vip-float-card { position: absolute; bottom: 16px; left: 16px; right: 16px; background: rgba(0,0,0,0.85); border: 1px solid #333; border-radius: 12px; padding: 14px; }
+.vip-float-title { color: #a855f7; font-size: 11px; font-weight: bold; letter-spacing: 1px; margin: 0 0 4px; }
+.vip-float-movie { font-weight: bold; margin: 0 0 4px; font-size: 15px; }
+.vip-float-left { color: #ff6b6b; font-size: 13px; margin: 0; font-weight: bold; }
+
+.vip-section { padding: 30px 24px; }
+.vip-section h2 { font-size: 28px; margin: 0 0 6px; }
+.vip-section-sub { color: #aaa; margin: 0 0 20px; font-size: 15px; }
+.vip-perks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.vip-perk { background: #151515; padding: 18px; border-radius: 12px; border: 1px solid #222; }
+.vip-perk-num { color: #a855f7; font-size: 22px; font-weight: bold; margin-bottom: 10px; }
+.vip-perk h3 { margin: 0 0 6px; font-size: 17px; }
+.vip-perk p { color: #aaa; font-size: 14px; line-height: 1.5; margin: 0; }
+
+.vip-experience { display: flex; gap: 30px; padding: 20px 24px 40px; align-items: center; }
+.vip-experience img { width: 48%; height: 320px; object-fit: cover; border-radius: 14px; }
+.vip-small-label { color: #a855f7; font-size: 11px; font-weight: bold; letter-spacing: 1px; }
+.vip-experience h2 { font-size: 28px; margin: 10px 0 16px; line-height: 1.2; }
+.vip-experience ul { list-style: none; padding: 0; margin: 0; }
+.vip-experience li { padding: 7px 0 7px 22px; position: relative; border-bottom: 1px solid #1f1f1f; color: #ddd; font-size: 15px; }
+.vip-experience li::before { content: ""; position: absolute; left: 0; top: 14px; width: 8px; height: 8px; background: #7c3aed; border-radius: 50%; }
+.vip-note { color: #a855f7; font-size: 14px; margin-top: 14px; font-style: italic; }
+
+.vip-prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.vip-card { background: #151515; border: 1px solid #222; border-radius: 14px; padding: 22px; cursor: pointer; position: relative; }
+.vip-card:hover { border-color: #555; }
+.vip-selected { border: 2px solid #7c3aed !important; }
+.vip-popular { background: #170f28; }
+.vip-popular-tag { position: absolute; top: -11px; left: 50%; transform: translateX(-50%); background: #7c3aed; color: #fff; font-size: 11px; font-weight: bold; padding: 5px 12px; border-radius: 12px; white-space: nowrap; }
+.vip-card h3 { margin: 6px 0; font-size: 18px; }
+.vip-price { font-size: 30px; font-weight: bold; color: #a855f7; margin: 10px 0 2px; }
+.vip-per { color: #aaa; font-size: 13px; margin: 0 0 10px; }
+.vip-desc { color: #ddd; font-size: 14px; margin: 0 0 14px; }
+.vip-card ul { list-style: none; padding: 0; margin: 0 0 18px; }
+.vip-card li { padding: 5px 0 5px 18px; position: relative; font-size: 14px; color: #ccc; }
+.vip-card li::before { content: ""; position: absolute; left: 0; top: 12px; width: 7px; height: 7px; background: #7c3aed; border-radius: 50%; }
+.vip-select { width: 100%; background: transparent; color: #fff; border: 1px solid #555; padding: 11px; border-radius: 20px; cursor: pointer; font-weight: bold; }
+.vip-select-active { width: 100%; background: #7c3aed; color: #fff; border: none; padding: 11px; border-radius: 20px; cursor: pointer; font-weight: bold; }
+
+.vip-booking { background: #151515; margin: 10px 24px; padding: 24px; border-radius: 14px; border: 1px solid #2a2a2a; }
+.vip-booking h2 { margin: 0 0 6px; }
+.vip-booking p { color: #ccc; }
+.vip-form { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 12px; margin-top: 18px; align-items: end; }
+.vip-form label { display: block; color: #aaa; font-size: 13px; margin-bottom: 6px; }
+.vip-form input, .vip-form select { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #0a0a0a; color: #fff; font-size: 15px; outline: none; }
+.vip-confirm { background: #7c3aed; color: #fff; border: none; padding: 13px 22px; border-radius: 20px; font-weight: bold; cursor: pointer; white-space: nowrap; }
+.vip-success { background: #171028; border: 1px solid #7c3aed; padding: 16px; border-radius: 10px; margin-top: 18px; }
+.vip-success h3 { margin: 0 0 6px; }
+.vip-success p { margin: 0 0 10px; }
+.vip-success button { background: transparent; color: #fff; border: 1px solid #555; padding: 8px 14px; border-radius: 20px; cursor: pointer; }
+
+.vip-faq { padding: 30px 24px; max-width: 800px; }
+.vip-faq h3 { font-size: 20px; margin-bottom: 14px; }
+.vip-faq p { color: #bbb; font-size: 14px; line-height: 1.6; }
+
+@media (max-width: 800px) {
+  .vip-hero, .vip-experience { flex-direction: column; }
+  .vip-hero-left h1 { font-size: 36px; }
+  .vip-perks, .vip-prices { grid-template-columns: 1fr; }
+  .vip-experience img { width: 100%; }
+  .vip-form { grid-template-columns: 1fr; }
+  .vip-stats { gap: 18px; }
+}

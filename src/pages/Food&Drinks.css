@@ -1,0 +1,58 @@
+.food-page { background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; width: 100%; min-height: 100vh; padding-bottom: 50px; }
+.food-top { display: flex; justify-content: space-between; align-items: center; padding: 28px 24px 10px; flex-wrap: wrap; gap: 12px; }
+.food-top h1 { font-size: 30px; margin: 0; }
+.food-top p { color: #aaa; margin: 4px 0 0; font-size: 14px; }
+.cart-btn { background: #7c3aed; color: #fff; border: none; padding: 12px 20px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 14px; }
+.cart-btn:hover { background: #6d28d9; }
+
+.food-section { padding: 20px 24px 0; }
+.food-section h2 { font-size: 22px; margin: 0 0 14px; }
+.combo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.combo-card { background: #170f28; border: 1px solid #3b1f6e; padding: 18px; border-radius: 12px; }
+.combo-save { background: #7c3aed; font-size: 11px; font-weight: bold; padding: 5px 10px; border-radius: 12px; }
+.combo-card h3 { margin: 12px 0 6px; font-size: 18px; }
+.combo-card p { color: #ccc; font-size: 14px; margin: 0 0 14px; line-height: 1.5; }
+.combo-price-row { display: flex; justify-content: space-between; align-items: center; }
+.combo-old { color: #888; text-decoration: line-through; font-size: 13px; margin-right: 8px; }
+.combo-price { font-size: 19px; font-weight: bold; color: #a855f7; }
+.combo-price-row button, .food-bottom button { background: #7c3aed; color: #fff; border: none; padding: 9px 18px; border-radius: 20px; font-weight: bold; cursor: pointer; }
+
+.food-search-row { padding: 24px 24px 0; }
+.food-search-row input { width: 100%; max-width: 600px; padding: 13px 15px; border-radius: 10px; border: 1px solid #333; background: #1a1a1a; color: #fff; font-size: 15px; outline: none; }
+.food-search-row input:focus { border-color: #7c3aed; }
+.food-pills { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.food-pills button { background: #1e1e1e; color: #ddd; border: 1px solid #333; padding: 7px 14px; border-radius: 20px; cursor: pointer; font-size: 13px; }
+.pill-active { background: #7c3aed !important; color: #fff !important; border-color: #7c3aed !important; }
+.food-count { padding: 18px 24px 0; color: #aaa; font-size: 14px; margin: 0; }
+
+.cart-box { background: #151515; border: 1px solid #7c3aed; margin: 16px 24px 0; padding: 18px; border-radius: 12px; }
+.cart-box h3 { margin: 0 0 12px; }
+.cart-empty { color: #aaa; }
+.cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #222; }
+.cart-item p { color: #aaa; font-size: 13px; margin: 4px 0 0; }
+.cart-item button { background: transparent; color: #ff6b6b; border: 1px solid #444; padding: 6px 12px; border-radius: 20px; cursor: pointer; }
+.cart-total { display: flex; justify-content: space-between; padding: 14px 0; font-size: 18px; }
+.checkout-btn { width: 100%; background: #7c3aed; color: #fff; border: none; padding: 13px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 15px; }
+
+.food-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 14px 24px; }
+.food-card { background: #141414; border: 1px solid #1f1f1f; border-radius: 12px; overflow: hidden; }
+.food-card:hover { border-color: #333; }
+.food-img-wrap { position: relative; }
+.food-img-wrap img { width: 100%; height: 180px; object-fit: cover; display: block; background: #222; }
+.food-tag { position: absolute; top: 10px; left: 10px; background: #7c3aed; font-size: 11px; font-weight: bold; padding: 5px 9px; border-radius: 12px; }
+.food-cat { position: absolute; bottom: 10px; left: 10px; background: rgba(0,0,0,0.8); font-size: 11px; padding: 5px 9px; border-radius: 12px; color: #ddd; }
+.food-info { padding: 14px; }
+.food-info h3 { margin: 0 0 6px; font-size: 17px; }
+.food-info p { color: #aaa; font-size: 14px; line-height: 1.5; margin: 0 0 12px; min-height: 42px; }
+.food-bottom { display: flex; justify-content: space-between; align-items: center; }
+.food-price { font-size: 18px; font-weight: bold; color: #a855f7; }
+.food-no { text-align: center; color: #aaa; padding: 30px; }
+
+.food-note { background: #151515; margin: 10px 24px; padding: 20px; border-radius: 12px; border: 1px solid #222; }
+.food-note h3 { margin: 0 0 8px; }
+.food-note p { color: #bbb; font-size: 14px; line-height: 1.6; }
+
+@media (max-width: 800px) {
+  .combo-row, .food-grid { grid-template-columns: 1fr; }
+  .food-top { flex-direction: column; align-items: flex-start; }
+}

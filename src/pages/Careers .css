@@ -1,0 +1,74 @@
+.career-page { background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; width: 100%; min-height: 100vh; padding-bottom: 50px; }
+.career-badge { background: #7c3aed; font-size: 11px; font-weight: bold; padding: 7px 13px; border-radius: 20px; letter-spacing: 1px; }
+.career-hero { display: flex; gap: 30px; padding: 40px 24px; align-items: center; }
+.career-hero h1 { font-size: 48px; line-height: 1.05; margin: 18px 0 12px; }
+.career-hero h1 span { color: #a855f7; }
+.career-hero p { color: #ccc; font-size: 16px; line-height: 1.6; max-width: 520px; }
+.career-hero-btns { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+.career-apply-main { background: #7c3aed; color: #fff; border: none; padding: 13px 24px; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: 15px; }
+.career-perks-btn { background: transparent; color: #fff; border: 1px solid #555; padding: 13px 22px; border-radius: 20px; cursor: pointer; }
+.career-stats { display: flex; gap: 30px; margin-top: 28px; }
+.career-stats div { display: flex; flex-direction: column; }
+.career-stats b { font-size: 22px; color: #a855f7; }
+.career-stats span { color: #aaa; font-size: 12px; margin-top: 3px; }
+.career-hero-right { flex: 1; position: relative; }
+.career-hero-right img { width: 100%; height: 380px; object-fit: cover; border-radius: 16px; }
+.career-float { position: absolute; bottom: 16px; left: 16px; right: 16px; background: rgba(0,0,0,0.85); border: 1px solid #333; border-radius: 12px; padding: 14px; }
+.career-float p { font-weight: bold; margin: 0 0 4px; color: #fff !important; font-size: 14px; }
+.career-float span { color: #aaa; font-size: 13px; }
+
+.career-perks { padding: 10px 24px; }
+.career-perks h2 { font-size: 26px; margin: 0 0 14px; }
+.career-perks-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.career-perks-grid div { background: #151515; border: 1px solid #222; padding: 18px; border-radius: 12px; }
+.career-perks-grid span { color: #a855f7; font-size: 22px; font-weight: bold; }
+.career-perks-grid h3 { margin: 10px 0 6px; font-size: 17px; }
+.career-perks-grid p { color: #aaa; font-size: 14px; line-height: 1.5; margin: 0; }
+
+.career-jobs { padding: 24px 24px 0; }
+.career-jobs-top { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.career-jobs-top h2 { font-size: 26px; margin: 0; }
+.career-jobs-top input { padding: 12px 14px; border-radius: 10px; border: 1px solid #333; background: #1a1a1a; color: #fff; font-size: 14px; outline: none; width: 320px; max-width: 100%; }
+.career-jobs-top input:focus { border-color: #7c3aed; }
+.career-pills { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.career-pills button { background: #1e1e1e; color: #ddd; border: 1px solid #333; padding: 7px 14px; border-radius: 20px; cursor: pointer; font-size: 13px; }
+.career-pill-active { background: #7c3aed !important; color: #fff !important; border-color: #7c3aed !important; }
+.career-list { margin-top: 16px; }
+.career-row { display: flex; gap: 18px; justify-content: space-between; align-items: flex-start; background: #141414; border: 1px solid #1f1f1f; padding: 18px; border-radius: 12px; margin-bottom: 12px; }
+.career-row:hover { border-color: #333; }
+.career-row-left { flex: 1; }
+.career-row-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.career-row-head h3 { font-size: 19px; margin: 0; }
+.career-tag { background: #7c3aed; font-size: 11px; font-weight: bold; padding: 4px 9px; border-radius: 12px; }
+.career-meta { color: #aaa; font-size: 13px; margin: 6px 0 4px; }
+.career-salary { color: #a855f7; font-weight: bold; font-size: 15px; margin: 0 0 8px; }
+.career-desc { color: #ddd; font-size: 14px; line-height: 1.5; margin: 0 0 10px; max-width: 650px; }
+.career-skills { display: flex; gap: 6px; flex-wrap: wrap; }
+.career-skills span { background: #1e1e1e; border: 1px solid #333; font-size: 12px; padding: 4px 9px; border-radius: 20px; }
+.career-row button { background: #7c3aed; color: #fff; border: none; padding: 11px 20px; border-radius: 20px; font-weight: bold; cursor: pointer; flex-shrink: 0; }
+.career-no { text-align: center; color: #aaa; padding: 30px; }
+
+.career-apply { background: #151515; margin: 20px 24px; padding: 22px; border-radius: 14px; border: 1px solid #2a2a2a; }
+.career-apply h2 { margin: 0 0 6px; }
+.career-apply p { color: #ccc; font-size: 14px; }
+.career-form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 18px; }
+.career-form label { display: block; color: #aaa; font-size: 13px; margin-bottom: 6px; }
+.career-form input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #0a0a0a; color: #fff; font-size: 14px; outline: none; }
+.career-submit-row { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 18px; flex-wrap: wrap; }
+.career-submit-row p { color: #aaa; font-size: 13px; margin: 0; }
+.career-submit-row button { background: #7c3aed; color: #fff; border: none; padding: 12px 24px; border-radius: 20px; font-weight: bold; cursor: pointer; }
+.career-success { background: #170f28; border: 1px solid #7c3aed; padding: 16px; border-radius: 10px; margin-top: 16px; }
+.career-success h3 { margin: 0 0 6px; }
+.career-success p { margin: 0 0 6px; }
+.career-success button { background: transparent; color: #fff; border: 1px solid #555; padding: 8px 14px; border-radius: 20px; cursor: pointer; margin-top: 6px; }
+
+.career-note { background: #170f28; border: 1px solid #3b1f6e; margin: 0 24px; padding: 20px; border-radius: 12px; }
+.career-note h3 { margin: 0 0 8px; }
+.career-note p { color: #bbb; font-size: 14px; line-height: 1.6; margin: 0; }
+
+@media (max-width: 800px) {
+  .career-hero { flex-direction: column; }
+  .career-hero h1 { font-size: 34px; }
+  .career-perks-grid, .career-form { grid-template-columns: 1fr; }
+  .career-row { flex-direction: column; }
+}

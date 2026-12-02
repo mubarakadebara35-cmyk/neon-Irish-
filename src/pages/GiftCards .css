@@ -1,0 +1,62 @@
+.gift-page { background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; width: 100%; min-height: 100vh; padding-bottom: 50px; }
+.gift-top { display: flex; justify-content: space-between; align-items: center; padding: 28px 24px 10px; flex-wrap: wrap; gap: 12px; }
+.gift-top h1 { font-size: 30px; margin: 0; }
+.gift-top p { color: #aaa; margin: 4px 0 0; font-size: 14px; }
+.gift-badge { background: #7c3aed; padding: 7px 14px; border-radius: 20px; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+
+.gift-preview-wrap { display: flex; gap: 24px; padding: 18px 24px; align-items: stretch; }
+.gift-card-preview { flex: 1.4; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; min-height: 240px; }
+.gift-preview-top { display: flex; justify-content: space-between; font-size: 11px; font-weight: bold; letter-spacing: 1px; }
+.gift-card-preview h2 { font-size: 34px; margin: 20px 0 6px; }
+.gift-preview-msg { font-size: 15px; opacity: 0.9; margin: 0 0 20px; }
+.gift-preview-bottom { display: flex; gap: 40px; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 14px; }
+.gift-preview-bottom div { display: flex; flex-direction: column; }
+.gift-preview-bottom span { font-size: 10px; letter-spacing: 1px; opacity: 0.8; }
+.gift-preview-bottom b { font-size: 16px; margin-top: 3px; }
+.gift-preview-code { font-size: 12px; letter-spacing: 1px; opacity: 0.8; margin: 14px 0 0; }
+.gift-info { flex: 1; background: #151515; border: 1px solid #222; padding: 20px; border-radius: 14px; }
+.gift-info h3 { margin: 0 0 12px; font-size: 20px; }
+.gift-info p { color: #bbb; font-size: 14px; line-height: 1.6; margin: 0 0 8px; }
+.gift-note { color: #a855f7 !important; font-weight: bold; margin-top: 12px !important; }
+
+.gift-section { padding: 10px 24px; }
+.gift-section h2 { font-size: 22px; margin: 0 0 12px; }
+.gift-amounts { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.gift-amounts button { background: #151515; color: #fff; border: 1px solid #333; padding: 12px 18px; border-radius: 10px; cursor: pointer; font-size: 15px; font-weight: bold; }
+.gift-amount-active { background: #7c3aed !important; border-color: #7c3aed !important; }
+.gift-custom { display: flex; align-items: center; gap: 10px; background: #151515; border: 1px solid #333; padding: 8px 12px; border-radius: 10px; }
+.gift-custom span { color: #aaa; font-size: 13px; }
+.gift-custom input { background: #0a0a0a; color: #fff; border: 1px solid #333; padding: 8px; border-radius: 6px; width: 130px; outline: none; }
+
+.gift-designs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.gift-designs button { padding: 20px 14px; border-radius: 12px; border: 2px solid transparent; cursor: pointer; color: #fff; text-align: left; display: flex; flex-direction: column; gap: 8px; }
+.gift-design-active { border-color: #fff !important; }
+.gift-designs span { font-size: 12px; opacity: 0.9; }
+.gift-designs b { font-size: 16px; }
+
+.gift-form-wrap { background: #151515; margin: 20px 24px; padding: 22px; border-radius: 14px; border: 1px solid #2a2a2a; }
+.gift-form-wrap h2 { margin: 0 0 14px; }
+.gift-form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.gift-form label { display: block; color: #aaa; font-size: 13px; margin-bottom: 6px; }
+.gift-form input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #333; background: #0a0a0a; color: #fff; font-size: 14px; outline: none; }
+.gift-qty { display: flex; align-items: center; justify-content: space-between; background: #0a0a0a; border: 1px solid #333; border-radius: 8px; padding: 4px; max-width: 200px; }
+.gift-qty button { background: #222; color: #fff; border: none; width: 36px; height: 36px; border-radius: 6px; font-size: 18px; cursor: pointer; }
+.gift-qty span { font-weight: bold; font-size: 16px; }
+.gift-total { display: flex; justify-content: space-between; align-items: center; background: #0a0a0a; border: 1px solid #333; border-radius: 10px; padding: 16px; margin-top: 18px; flex-wrap: wrap; gap: 12px; }
+.gift-total p { margin: 0 0 4px; color: #ccc; font-size: 14px; }
+.gift-total-big { font-size: 22px; font-weight: bold; color: #a855f7 !important; }
+.gift-total-small { color: #888 !important; font-size: 12px !important; }
+.gift-total button { background: #7c3aed; color: #fff; border: none; padding: 12px 24px; border-radius: 20px; font-weight: bold; cursor: pointer; }
+.gift-success { background: #170f28; border: 1px solid #7c3aed; padding: 16px; border-radius: 10px; margin-top: 16px; }
+.gift-success h3 { margin: 0 0 6px; }
+.gift-success p { margin: 0 0 6px; color: #ccc; }
+.gift-success button { background: transparent; color: #fff; border: 1px solid #555; padding: 8px 14px; border-radius: 20px; cursor: pointer; margin-top: 6px; }
+
+.gift-faq { padding: 10px 24px; max-width: 800px; }
+.gift-faq h3 { font-size: 20px; margin-bottom: 14px; }
+.gift-faq p { color: #bbb; font-size: 14px; line-height: 1.6; }
+
+@media (max-width: 800px) {
+  .gift-preview-wrap { flex-direction: column; }
+  .gift-designs, .gift-form { grid-template-columns: 1fr; }
+}
