@@ -1,23 +1,22 @@
 a.nav-link {
-    color: white;
+  color: white;
 }
-a.nav-link:hover{
-    color:magenta;
+a.nav-link:hover {
+  color: magenta;
 }
-a.nav-link:active{
-    color: magenta;
+a.nav-link:active {
+  color: magenta;
 }
 a.nav-link:last-child {
-    color: white;
-    padding: 8px 20px;
-    border-radius: 16px;
-    margin-left: auto;
-    transition: all 1s ease;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 16px;
+  margin-left: auto;
+  transition: all 1s ease;
 }
 
 a.nav-link:last-child:hover {
-    color: magenta;
-  
+  color: magenta;
 }
 
 .nav-link.contact-btn {
@@ -25,15 +24,14 @@ a.nav-link:last-child:hover {
   color: black;
   border-radius: 50px;
   padding: 8px 22px;
-
 }
 
 .carousel-item img {
   width: 100%;
   height: 600px;
-  object-fit: contain;   /* show the whole image, with empty space if needed */
+  object-fit: contain; /* show the whole image, with empty space if needed */
   object-position: center;
-  background: #000;      /* fills the empty space with black */
+  background: #000; /* fills the empty space with black */
 }
 
 .f-footer {
@@ -41,22 +39,21 @@ a.nav-link:last-child:hover {
   --f-grey: #a8a8b0;
   background: #000;
   color: #fff;
-  font-family: 'Barlow', system-ui, sans-serif;
+  font-family: "Barlow", system-ui, sans-serif;
   text-align: left;
   width: 100%;
   border-top: 3px solid var(--f-yellow);
 }
 .f-footer a {
-   text-decoration: none;
-   }
+  text-decoration: none;
+}
 
-
-
-
-.f-footer-top { height: auto; }
+.f-footer-top {
+  height: auto;
+}
 
 .f-brand-mark {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: "Barlow Condensed", sans-serif;
   font-style: italic;
   font-weight: 700;
   font-size: 3rem;
@@ -65,16 +62,21 @@ a.nav-link:last-child:hover {
   margin: 0 0 1.25rem;
 }
 .f-brand-title {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: "Barlow Condensed", sans-serif;
   font-weight: 700;
   font-size: 1.9rem;
   line-height: 1.05;
   margin: 0 0 0.75rem;
 }
-.f-brand-text { color: var(--f-grey); line-height: 1.6; max-width: 36ch; margin: 0; }
+.f-brand-text {
+  color: var(--f-grey);
+  line-height: 1.6;
+  max-width: 36ch;
+  margin: 0;
+}
 
 .f-col-title {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: "Barlow Condensed", sans-serif;
   font-weight: 600;
   font-size: 1.25rem;
   color: var(--f-yellow);
@@ -82,29 +84,47 @@ a.nav-link:last-child:hover {
   position: relative;
   top: 50px;
 }
-.f-col-list { list-style: none; padding: 0; margin: 0; 
+.f-col-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
   margin-top: 3.5rem;
 }
-.f-col-list li { margin-bottom: 0.6rem; }
+.f-col-list li {
+  margin-bottom: 0.6rem;
+}
 .f-col-list a {
   color: #fff;
   font-size: 0.95rem;
   border-bottom: 1px solid transparent;
-  transition: color 0.2s, border-color 0.2s;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
 }
-.f-col-list a:hover, .f-col-list a:focus-visible {
+.f-col-list a:hover,
+.f-col-list a:focus-visible {
   color: var(--f-yellow);
 }
 
-.f-news { border-top: 1px solid rgba(255, 255, 255, 0.15); padding: 2.5rem 0; }
+.f-news {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 2.5rem 0;
+}
 .f-news h3 {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: "Barlow Condensed", sans-serif;
   font-weight: 700;
   font-size: 1.6rem;
   margin: 0 0 0.4rem;
 }
-.f-news p { color: var(--f-grey); margin: 0; }
-.f-label { display: block; font-size: 0.85rem; margin-bottom: 0.4rem; }
+.f-news p {
+  color: var(--f-grey);
+  margin: 0;
+}
+.f-label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+}
 .f-input {
   width: 100%;
   padding: 0.75rem 1rem;
@@ -114,7 +134,10 @@ a.nav-link:last-child:hover {
   color: #000;
   font-size: 1rem;
 }
-.f-input:focus { outline: none; border-color: var(--f-yellow); }
+.f-input:focus {
+  outline: none;
+  border-color: var(--f-yellow);
+}
 
 .f-subscribe.btn {
   margin-top: 0.9rem;
@@ -124,14 +147,20 @@ a.nav-link:last-child:hover {
   font-weight: 500;
   border-radius: 999px;
   padding: 0.55rem 1.75rem;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
-.f-subscribe.btn:hover, .f-subscribe.btn:focus-visible {
+.f-subscribe.btn:hover,
+.f-subscribe.btn:focus-visible {
   background: transparent;
   color: var(--f-yellow);
   border-color: var(--f-yellow);
 }
-.f-thanks { color: var(--f-yellow); margin-top: 0.9rem; }
+.f-thanks {
+  color: var(--f-yellow);
+  margin-top: 0.9rem;
+}
 
 .f-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.15);
@@ -140,14 +169,14 @@ a.nav-link:last-child:hover {
   font-size: 0.85rem;
 }
 
-.fool{
-   border: #8000ff;
-   border-radius: 15px;
-   height: 70px;
-   background-color: #8000ff;
-   animation: 30px;
+.fool {
+  border: #8000ff;
+  border-radius: 15px;
+  height: 70px;
+  background-color: #8000ff;
+  animation: 30px;
 }
-.testme h4{
+.testme h4 {
   display: none;
 }
 .movie-card {
@@ -202,9 +231,9 @@ a.nav-link:last-child:hover {
   white-space: nowrap;
 }
 
-.trailer-pill:hover{
+.trailer-pill:hover {
   background-color: aliceblue;
-  color:black;
+  color: black;
 }
 
 .play-circle {
