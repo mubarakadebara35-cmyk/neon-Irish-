@@ -5,7 +5,7 @@ const IMAX = () => {
   return (
     <div>
       <PageBanner
-        title="Membershipmmmmmmmmmmmm"
+        title=""
         subtitle="Experience movies on the biggest screen"
         backgroundImage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIGd0qHayfZPSoSAnNIhjyjCJCmV_q5Vl7WicNtEu9gw&s=10"
       />
